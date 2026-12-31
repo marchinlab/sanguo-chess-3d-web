@@ -1,8 +1,8 @@
-# 三国象棋3D 网页试玩版
+# 三国象棋 · 网页试玩
 
-根目录 index.html 是**秒开的跳转页**（约 2KB），自动把玩家送到国内 CDN 的同一构建；/full/ 是完整镜像（约 22MB，海外或 CDN 不可用时备用）。
+分享链接（单层结构，公众号/微信内可直接打开）：https://marchinlab.github.io/sanguo-chess-3d-web/
 
-- 构建：2026-12-29 10:40（源 09:40）
-- 主分享短链：https://tinyurl.com/sanguo3dweb
-- 源码仓库：https://github.com/marchinlab/sanguo-chess-3d（私有）
-
+- 资源包 18.1MB，首次进站有中文 MB 进度条；`sw.js` 做运行时缓存，第二次进站秒开。
+- 国内更快的镜像（浏览器打开，微信内会被判未备案域名拦截）：
+  https://cloud1-d6gg1uiqz64ce888f-1535747747.tcloudbaseapp.com/
+- 源码私有仓库：https://github.com/marchinlab/sanguo-chess-3d
